@@ -1,0 +1,13 @@
+In-text citations found: 25; missing from reference list: none
+References not cited in text: none
+Reference list alphabetical: True
+References with DOI/URL: 25/25
+Figures captioned: [1, 2, 3, 4, 5, 6]; mentioned in text: [1, 2, 3, 4, 5, 6]; uncaptioned mentions: none; never mentioned: none
+Tables captioned: [1, 2, 3, 4, 5]; mentioned in text: [1, 2, 3, 4, 5]; uncaptioned mentions: none; never mentioned: none
+Abstract words: 94 (JISTEM: ~100)
+Keywords: 5 (JISTEM: 5)
+Document author metadata empty: True
+Placeholders remaining: [PLACEHOLDER – the authors should state how AI assistance was used in preparing this manuscript, in line with COPE guidance.]; [PLACEHOLDER – to be added in the accepted version only, as required by JISTEM]; [PLACEHOLDER – to be completed by the authors: target population and eligibility criteria; platforms and recruitment procedure; exact fieldwork dates; number of people reached and response rate; ethics committee approval or the reason it was not required.]
+Key numbers present in manuscript: interaction b=1.57:OK, ridge CV R2=0.371:OK, logistic test AUC=0.832:OK, M4 R2=0.435:OK, beginner slope=-1.08:OK, expert slope=3.64:OK, N complete case=472:OK
+Figures below 300 dpi: none
+Page count (LibreOffice render): 25 (JISTEM max 30)

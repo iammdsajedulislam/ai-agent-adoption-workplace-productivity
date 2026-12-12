@@ -1,0 +1,129 @@
+
+== Year ==
+Year
+2026    218
+2025    185
+2024    120
+
+== Industry ==
+Industry
+Technology                            106
+Finance & Banking                      67
+Healthcare                             62
+Retail & E-commerce                    51
+Consulting & Professional Services     48
+Manufacturing                          39
+Education                              37
+Telecommunications                     33
+Logistics & Supply Chain               32
+Government & Public Sector             26
+Energy & Utilities                     22
+
+== Company_Size ==
+Company_Size
+Medium (51-250)       159
+Enterprise (1000+)    131
+Large (251-1000)      123
+Small (1-50)          110
+
+== Job_Role ==
+Job_Role
+Software Engineer             81
+Customer Support Agent        54
+Financial Analyst             54
+Data Analyst                  46
+Marketing Specialist          45
+Sales Representative          38
+Operations Manager            35
+Project Manager               32
+HR Specialist                 28
+Administrative Assistant      24
+Product Manager               21
+Content Writer / Editor       21
+Legal & Compliance Officer    18
+Healthcare Administrator      15
+Teacher / Trainer             11
+
+== Age_Group ==
+Age_Group
+25-34    167
+35-44    153
+45-54    115
+18-24     41
+55+       39
+NaN        8
+
+== AI_Agent_Usage ==
+AI_Agent_Usage
+Moderate     175
+High         162
+Low           91
+Very High     82
+No Usage      13
+
+== AI_Agent_Type ==
+AI_Agent_Type
+Multi-Agent System           97
+Content Generation Agent     84
+Research & Analysis Agent    72
+Coding Agent                 61
+Workflow Automation Agent    60
+Data Processing Agent        52
+Customer Service Agent       44
+Scheduling & Admin Agent     40
+No Agent                     13
+
+== AI_Skill_Level ==
+AI_Skill_Level
+Intermediate    207
+Beginner        131
+Advanced        129
+Expert           53
+NaN               3
+
+== Workload_Level ==
+Workload_Level
+Moderate     198
+High         177
+Low           74
+Very High     74
+
+== Human_AI_Collaboration ==
+Human_AI_Collaboration
+Moderate     209
+High         146
+Low          105
+Excellent     63
+
+== Job_Risk_Level ==
+Job_Risk_Level
+Moderate     193
+Low          147
+High         125
+Very High     58
+
+== Overall_AI_Impact ==
+Overall_AI_Impact
+Positive           209
+Neutral            151
+Highly Positive    105
+Negative            58
+
+== Country ==
+Country
+United States           96
+India                   63
+Canada                  41
+United Kingdom          40
+Germany                 38
+Australia               31
+Singapore               30
+France                  27
+Brazil                  25
+Japan                   24
+Pakistan                22
+Mexico                  21
+United Arab Emirates    18
+South Africa            17
+Nigeria                 16
+Netherlands             14

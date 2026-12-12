@@ -1,0 +1,588 @@
+{
+ "split": {
+  "n_train": 412,
+  "n_test": 104
+ },
+ "regression": {
+  "Baseline (mean)": {
+   "cv_R2": -0.025653609980204627,
+   "cv_R2_sd": 0.0319979247091693,
+   "best_params": {},
+   "train": {
+    "R2": 0.0,
+    "MAE": 11.196871759826562,
+    "RMSE": 14.705013825321089
+   },
+   "test": {
+    "R2": -0.012034313479698078,
+    "MAE": 10.72521938013443,
+    "RMSE": 13.238654634724744
+   },
+   "n_features": 51,
+   "secs": 1.3729467391967773
+  },
+  "Linear regression": {
+   "cv_R2": 0.3131307046302041,
+   "cv_R2_sd": 0.11800719636684323,
+   "best_params": {
+    "m__fit_intercept": "True"
+   },
+   "train": {
+    "R2": 0.4568543794534893,
+    "MAE": 8.021981146439654,
+    "RMSE": 10.837361947140655
+   },
+   "test": {
+    "R2": 0.32971649745112463,
+    "MAE": 8.717010782332043,
+    "RMSE": 10.773963475872815
+   },
+   "n_features": 52,
+   "secs": 0.07425761222839355
+  },
+  "Ridge": {
+   "cv_R2": 0.3656801412386126,
+   "cv_R2_sd": 0.09314837583761533,
+   "best_params": {
+    "m__alpha": "100"
+   },
+   "train": {
+    "R2": 0.4125889320518715,
+    "MAE": 8.488183974370207,
+    "RMSE": 11.270326553752145
+   },
+   "test": {
+    "R2": 0.43595648384906593,
+    "MAE": 7.809956584787471,
+    "RMSE": 9.883312769607228
+   },
+   "n_features": 52,
+   "secs": 0.24056792259216309
+  },
+  "Lasso": {
+   "cv_R2": 0.35870918530961715,
+   "cv_R2_sd": 0.08780904366312457,
+   "best_params": {
+    "m__alpha": "1"
+   },
+   "train": {
+    "R2": 0.37756167435417265,
+    "MAE": 8.794584412466172,
+    "RMSE": 11.601485459580314
+   },
+   "test": {
+    "R2": 0.4293512596973805,
+    "MAE": 7.841852473948255,
+    "RMSE": 9.941013537139511
+   },
+   "n_features": 52,
+   "secs": 0.16195368766784668
+  },
+  "Random forest": {
+   "cv_R2": 0.3397813716041159,
+   "cv_R2_sd": 0.09479043175703039,
+   "best_params": {
+    "m__max_depth": "None",
+    "m__max_features": "0.33",
+    "m__min_samples_leaf": "5",
+    "m__n_estimators": "500"
+   },
+   "train": {
+    "R2": 0.5926361062301515,
+    "MAE": 6.965230498614696,
+    "RMSE": 9.385484650061619
+   },
+   "test": {
+    "R2": 0.3758540292828889,
+    "MAE": 8.17079356226449,
+    "RMSE": 10.396551742425642
+   },
+   "n_features": 51,
+   "secs": 12.989376068115234
+  },
+  "Gradient boosting": {
+   "cv_R2": 0.32121295093528757,
+   "cv_R2_sd": 0.10710682681127434,
+   "best_params": {
+    "m__learning_rate": "0.03",
+    "m__max_depth": "2",
+    "m__n_estimators": "200",
+    "m__subsample": "0.8"
+   },
+   "train": {
+    "R2": 0.5567794275957711,
+    "MAE": 7.438724918597515,
+    "RMSE": 9.78983545368617
+   },
+   "test": {
+    "R2": 0.3596196599465892,
+    "MAE": 8.549860309523003,
+    "RMSE": 10.530893699625512
+   },
+   "n_features": 51,
+   "secs": 3.2220139503479004
+  },
+  "XGBoost": {
+   "cv_R2": 0.33536734580993655,
+   "cv_R2_sd": 0.0973538710598239,
+   "best_params": {
+    "m__colsample_bytree": "0.7",
+    "m__learning_rate": "0.03",
+    "m__max_depth": "2",
+    "m__n_estimators": "300",
+    "m__reg_lambda": "5",
+    "m__subsample": "0.8"
+   },
+   "train": {
+    "R2": 0.5553366541862488,
+    "MAE": 7.38065767288208,
+    "RMSE": 9.805756213542818
+   },
+   "test": {
+    "R2": 0.35920315980911255,
+    "MAE": 8.503710746765137,
+    "RMSE": 10.534317611225688
+   },
+   "n_features": 51,
+   "secs": 1.6368532180786133
+  },
+  "CatBoost": {
+   "cv_R2": 0.31351813214594765,
+   "cv_R2_sd": 0.11886631182803054,
+   "best_params": {
+    "m__depth": "3",
+    "m__iterations": "500",
+    "m__learning_rate": "0.03"
+   },
+   "train": {
+    "R2": 0.6655557044868119,
+    "MAE": 6.662521815245203,
+    "RMSE": 8.504079931186434
+   },
+   "test": {
+    "R2": 0.3735009647500468,
+    "MAE": 8.485017696895984,
+    "RMSE": 10.416131091048316
+   },
+   "n_features": 51,
+   "secs": 7.419930934906006
+  }
+ },
+ "repeated_cv": {
+  "Linear regression": {
+   "R2_mean": 0.3105462688614258,
+   "R2_sd": 0.10214196564556603,
+   "MAE_mean": 9.024139211489508,
+   "RMSE_mean": 11.820655118357266,
+   "vs_linear": null
+  },
+  "Ridge": {
+   "R2_mean": 0.37128671690497334,
+   "R2_sd": 0.07380758692762308,
+   "MAE_mean": 8.677512507636633,
+   "RMSE_mean": 11.325678576628059,
+   "vs_linear": {
+    "dR2": 0.06074044804354758,
+    "t": 1.9333591375770025,
+    "p": 0.06507203930195457
+   }
+  },
+  "Random forest": {
+   "R2_mean": 0.3455097682269799,
+   "R2_sd": 0.06538542008291638,
+   "MAE_mean": 8.85775004687933,
+   "RMSE_mean": 11.564444721293437,
+   "vs_linear": {
+    "dR2": 0.034963499365554145,
+    "t": 0.9742742087996485,
+    "p": 0.3396386871428446
+   }
+  },
+  "Gradient boosting": {
+   "R2_mean": 0.33504056657549325,
+   "R2_sd": 0.0765217905478335,
+   "MAE_mean": 8.89258511064307,
+   "RMSE_mean": 11.645091345600965,
+   "vs_linear": {
+    "dR2": 0.02449429771406751,
+    "t": 0.8635040784323489,
+    "p": 0.396408192165931
+   }
+  },
+  "XGBoost": {
+   "R2_mean": 0.33090375661849974,
+   "R2_sd": 0.07787564867226554,
+   "MAE_mean": 8.919759120941162,
+   "RMSE_mean": 11.677024307250976,
+   "vs_linear": {
+    "dR2": 0.020357487757073994,
+    "t": 0.7169794194286464,
+    "p": 0.4803069328652621
+   }
+  },
+  "CatBoost": {
+   "R2_mean": 0.32931595477943076,
+   "R2_sd": 0.08094269722754507,
+   "MAE_mean": 8.974718200799739,
+   "RMSE_mean": 11.688059954471752,
+   "vs_linear": {
+    "dR2": 0.018769685918005066,
+    "t": 0.6696505974261834,
+    "p": 0.5094724382758453
+   }
+  }
+ },
+ "modelB": {
+  "Linear regression": {
+   "R2_mean": 0.42188751710201894,
+   "R2_sd": 0.11367228197323263
+  },
+  "CatBoost": {
+   "R2_mean": 0.4444511650917533,
+   "R2_sd": 0.10037934013189201
+  }
+ },
+ "leakage_checks": {
+  "excluded_from_ModelA": [
+   "Tasks_Automated",
+   "Hours_Saved_Per_Week",
+   "Error_Rate",
+   "Job_Satisfaction",
+   "Overall_AI_Impact",
+   "Job_Risk_Level",
+   "Record_ID"
+  ],
+  "preprocessing_inside_pipeline": true,
+  "train_test_gap_R2": {
+   "Baseline (mean)": 0.012034313479698078,
+   "Linear regression": 0.12713788200236464,
+   "Ridge": -0.023367551797194408,
+   "Lasso": -0.05178958534320788,
+   "Random forest": 0.2167820769472626,
+   "Gradient boosting": 0.19715976764918197,
+   "XGBoost": 0.19613349437713623,
+   "CatBoost": 0.2920547397367651
+  },
+  "permuted_label_R2": -0.04620155948719158
+ },
+ "selected_regression_model": "Ridge",
+ "class_balance": 0.6007751937984496,
+ "classification": {
+  "Baseline (majority)": {
+   "cv_AUC": 0.5,
+   "best_params": {},
+   "test": {
+    "Accuracy": 0.5961538461538461,
+    "Precision": 0.5961538461538461,
+    "Recall": 1.0,
+    "F1": 0.7469879518072289,
+    "ROC_AUC": 0.5
+   },
+   "confusion": [
+    [
+     0,
+     42
+    ],
+    [
+     0,
+     62
+    ]
+   ],
+   "train_AUC": 0.5
+  },
+  "Logistic regression": {
+   "cv_AUC": 0.8621835188620903,
+   "best_params": {
+    "m__C": "0.1"
+   },
+   "test": {
+    "Accuracy": 0.7596153846153846,
+    "Precision": 0.7846153846153846,
+    "Recall": 0.8225806451612904,
+    "F1": 0.8031496062992126,
+    "ROC_AUC": 0.8317972350230416
+   },
+   "confusion": [
+    [
+     28,
+     14
+    ],
+    [
+     11,
+     51
+    ]
+   ],
+   "train_AUC": 0.8967594413847364
+  },
+  "Decision tree": {
+   "cv_AUC": 0.7920144557823129,
+   "best_params": {
+    "m__max_depth": "4",
+    "m__min_samples_leaf": "20"
+   },
+   "test": {
+    "Accuracy": 0.7019230769230769,
+    "Precision": 0.7246376811594203,
+    "Recall": 0.8064516129032258,
+    "F1": 0.7633587786259542,
+    "ROC_AUC": 0.7772657450076805
+   },
+   "confusion": [
+    [
+     23,
+     19
+    ],
+    [
+     12,
+     50
+    ]
+   ],
+   "train_AUC": 0.8581333595594021
+  },
+  "Random forest": {
+   "cv_AUC": 0.8423119202226346,
+   "best_params": {
+    "m__max_depth": "None",
+    "m__max_features": "0.33",
+    "m__min_samples_leaf": "5",
+    "m__n_estimators": "500"
+   },
+   "test": {
+    "Accuracy": 0.7403846153846154,
+    "Precision": 0.7777777777777778,
+    "Recall": 0.7903225806451613,
+    "F1": 0.784,
+    "ROC_AUC": 0.8229646697388633
+   },
+   "confusion": [
+    [
+     28,
+     14
+    ],
+    [
+     13,
+     49
+    ]
+   ],
+   "train_AUC": 0.9592348544453186
+  },
+  "SVM (RBF)": {
+   "cv_AUC": 0.8635367965367967,
+   "best_params": {
+    "m__C": "3",
+    "m__gamma": "0.01"
+   },
+   "test": {
+    "Accuracy": 0.7403846153846154,
+    "Precision": 0.7777777777777778,
+    "Recall": 0.7903225806451613,
+    "F1": 0.784,
+    "ROC_AUC": 0.8356374807987711
+   },
+   "confusion": [
+    [
+     28,
+     14
+    ],
+    [
+     13,
+     49
+    ]
+   ],
+   "train_AUC": 0.9135154405979543
+  },
+  "XGBoost": {
+   "cv_AUC": 0.8440885899814472,
+   "best_params": {
+    "m__colsample_bytree": "0.7",
+    "m__learning_rate": "0.03",
+    "m__max_depth": "2",
+    "m__n_estimators": "300",
+    "m__subsample": "0.8"
+   },
+   "test": {
+    "Accuracy": 0.7596153846153846,
+    "Precision": 0.7846153846153846,
+    "Recall": 0.8225806451612904,
+    "F1": 0.8031496062992126,
+    "ROC_AUC": 0.8198924731182796
+   },
+   "confusion": [
+    [
+     28,
+     14
+    ],
+    [
+     11,
+     51
+    ]
+   ],
+   "train_AUC": 0.9384588906372935
+  },
+  "CatBoost": {
+   "cv_AUC": 0.8337319882498454,
+   "best_params": {
+    "m__depth": "4",
+    "m__iterations": "500",
+    "m__learning_rate": "0.03"
+   },
+   "test": {
+    "Accuracy": 0.7596153846153846,
+    "Precision": 0.8032786885245902,
+    "Recall": 0.7903225806451613,
+    "F1": 0.7967479674796748,
+    "ROC_AUC": 0.8060675883256527
+   },
+   "confusion": [
+    [
+     30,
+     12
+    ],
+    [
+     13,
+     49
+    ]
+   ],
+   "train_AUC": 0.9999262391817466
+  }
+ },
+ "repeated_cv_classification": {
+  "Logistic regression": {
+   "AUC_mean": 0.8579892098460156,
+   "AUC_sd": 0.032106725647752285,
+   "vs_logistic": null
+  },
+  "Random forest": {
+   "AUC_mean": 0.8345288674084896,
+   "AUC_sd": 0.036109013766698166,
+   "vs_logistic": {
+    "dAUC": -0.02346034243752577,
+    "t": -2.4200134589321536,
+    "p": 0.023457392027438354
+   }
+  },
+  "SVM (RBF)": {
+   "AUC_mean": 0.8586501067775656,
+   "AUC_sd": 0.03350848870793232,
+   "vs_logistic": {
+    "dAUC": 0.0006608969315499724,
+    "t": 0.167520944754842,
+    "p": 0.8683637462892876
+   }
+  },
+  "XGBoost": {
+   "AUC_mean": 0.8413532651455548,
+   "AUC_sd": 0.03593081663348588,
+   "vs_logistic": {
+    "dAUC": -0.01663594470046081,
+    "t": -1.8458416289254682,
+    "p": 0.0772869662612891
+   }
+  },
+  "CatBoost": {
+   "AUC_mean": 0.8395800082424788,
+   "AUC_sd": 0.038089744480720306,
+   "vs_logistic": {
+    "dAUC": -0.01840920160353676,
+    "t": -1.8914509230173775,
+    "p": 0.07069299414820386
+   }
+  }
+ },
+ "selected_classifier": "SVM (RBF)",
+ "xai_model": "Random forest",
+ "shap_mean_abs_top15": {
+  "Human\u2013AI collaboration": 2.892341867646217,
+  "AI skill level": 2.4604730068514793,
+  "Monthly AI cost": 1.4109299147594816,
+  "Year (control)": 1.3191657083902475,
+  "AI agent usage": 0.9069232430131586,
+  "Trust in AI": 0.8231563220856064,
+  "Training hours": 0.29996342934113657,
+  "AI Agent Type: Multi-Agent System": 0.25007003583991294,
+  "Workload": 0.2383354662418483,
+  "Industry: Finance & Banking": 0.22261332234280604,
+  "Job Role: Software Engineer": 0.16771773871099438,
+  "Company size": 0.16479767728692762,
+  "Region: South Asia": 0.15015859118901712,
+  "Region: North America": 0.14807891165411274,
+  "Job Role: Financial Analyst": 0.13637833872803465
+ },
+ "shap_grouped": {
+  "Human\u2013AI collaboration": 2.892341867646217,
+  "AI skill level": 2.4604730068514793,
+  "Monthly AI cost": 1.4109299147594816,
+  "Year (control)": 1.3191657083902475,
+  "AI agent usage": 0.9069232430131586,
+  "Trust in AI": 0.8231563220856064,
+  "AI Agent Type": 0.6643755543179855,
+  "Region": 0.5600829140155872,
+  "Job Role": 0.518824123223956,
+  "Industry": 0.4011755791169524,
+  "Training hours": 0.29996342934113657,
+  "Workload": 0.2383354662418483,
+  "Company size": 0.16479767728692762,
+  "Age group": 0.10796274896196811
+ },
+ "shap_interaction_usage_skill_mean_abs": 0.16116528750222964,
+ "pdp_usage_by_skill": {
+  "Beginner": {
+   "No Usage": 6.44,
+   "Low": 6.42,
+   "Moderate": 6.59,
+   "High": 7.65,
+   "Very High": 9.41
+  },
+  "Intermediate": {
+   "No Usage": 7.69,
+   "Low": 7.68,
+   "Moderate": 7.9,
+   "High": 8.71,
+   "Very High": 10.57
+  },
+  "Advanced": {
+   "No Usage": 12.12,
+   "Low": 12.12,
+   "Moderate": 12.23,
+   "High": 12.84,
+   "Very High": 14.81
+  },
+  "Expert": {
+   "No Usage": 12.96,
+   "Low": 12.96,
+   "Moderate": 13.07,
+   "High": 13.83,
+   "Very High": 15.74
+  }
+ },
+ "individual": {
+  "beginner": {
+   "record": "AIW-0168",
+   "usage": "Moderate",
+   "skill": "Beginner",
+   "actual": 5.0,
+   "predicted": 6.353143029740302,
+   "base": 9.690868446601941
+  },
+  "expert": {
+   "record": "AIW-0354",
+   "usage": "Very High",
+   "skill": "Expert",
+   "actual": 22.5,
+   "predicted": 31.04568256535412,
+   "base": 9.690868446601941
+  }
+ },
+ "perm_importance_linear": {
+  "Usage_x_Skill": 0.27644892963409656,
+  "Year": 0.07313358833546364,
+  "Trust_in_AI": 0.06395414129925645,
+  "AI_Skill_Level_ord": 0.03422973419605304,
+  "AI_Agent_Usage_ord": 0.023162617369046956,
+  "Industry": 0.02115791207398789,
+  "Monthly_AI_Cost": 0.01356317365303381,
+  "Job_Role": 0.012414447058675105,
+  "AI_Agent_Type": 0.011827860932403237,
+  "Workload_Level_ord": 0.008630400063597126
+ }
+}

@@ -1,0 +1,73 @@
+                                 OLS Regression Results                                
+=======================================================================================
+Dep. Variable:     Productivity_Change_Percent   R-squared:                       0.435
+Model:                                     OLS   Adj. R-squared:                  0.369
+Method:                          Least Squares   F-statistic:                     8.227
+Date:                         Sat, 12 Dec 2026   Prob (F-statistic):           2.44e-37
+Time:                                 08:39:48   Log-Likelihood:                -1798.4
+No. Observations:                          472   AIC:                             3697.
+Df Residuals:                              422   BIC:                             3905.
+Df Model:                                   49                                         
+Covariance Type:                           HC3                                         
+========================================================================================================================================================
+                                                                                           coef    std err          z      P>|z|      [0.025      0.975]
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+Intercept                                                                                3.3792      5.617      0.602      0.547      -7.631      14.389
+C(AI_Agent_Type, Treatment('Content Generation Agent'))[T.Coding Agent]                 -1.4735      3.458     -0.426      0.670      -8.250       5.303
+C(AI_Agent_Type, Treatment('Content Generation Agent'))[T.Customer Service Agent]       -3.4199      3.966     -0.862      0.388     -11.192       4.353
+C(AI_Agent_Type, Treatment('Content Generation Agent'))[T.Data Processing Agent]         1.4480      2.661      0.544      0.586      -3.768       6.664
+C(AI_Agent_Type, Treatment('Content Generation Agent'))[T.Multi-Agent System]            1.3136      2.823      0.465      0.642      -4.220       6.847
+C(AI_Agent_Type, Treatment('Content Generation Agent'))[T.No Agent]                      7.9561      4.149      1.918      0.055      -0.175      16.087
+C(AI_Agent_Type, Treatment('Content Generation Agent'))[T.Research & Analysis Agent]    -1.8099      2.336     -0.775      0.439      -6.389       2.769
+C(AI_Agent_Type, Treatment('Content Generation Agent'))[T.Scheduling & Admin Agent]     -1.4481      2.799     -0.517      0.605      -6.934       4.038
+C(AI_Agent_Type, Treatment('Content Generation Agent'))[T.Workflow Automation Agent]    -0.5659      3.452     -0.164      0.870      -7.331       6.199
+C(Year)[T.2025]                                                                          3.0352      1.493      2.032      0.042       0.108       5.962
+C(Year)[T.2026]                                                                          6.9951      1.689      4.143      0.000       3.686      10.305
+C(Industry)[T.Education]                                                                -3.4417      2.523     -1.364      0.172      -8.386       1.503
+C(Industry)[T.Energy & Utilities]                                                       -2.5938      3.128     -0.829      0.407      -8.724       3.536
+C(Industry)[T.Finance & Banking]                                                         2.9627      2.818      1.051      0.293      -2.560       8.486
+C(Industry)[T.Government & Public Sector]                                               -5.1286      2.747     -1.867      0.062     -10.513       0.256
+C(Industry)[T.Healthcare]                                                               -0.8009      2.436     -0.329      0.742      -5.575       3.974
+C(Industry)[T.Logistics & Supply Chain]                                                 -5.4789      2.985     -1.835      0.066     -11.330       0.372
+C(Industry)[T.Manufacturing]                                                            -1.0673      2.751     -0.388      0.698      -6.459       4.325
+C(Industry)[T.Retail & E-commerce]                                                      -2.3627      2.404     -0.983      0.326      -7.074       2.348
+C(Industry)[T.Technology]                                                               -1.8399      2.267     -0.811      0.417      -6.284       2.604
+C(Industry)[T.Telecommunications]                                                        1.5592      2.706      0.576      0.565      -3.745       6.864
+C(Job_Role)[T.Content Writer / Editor]                                                  -3.6870      3.723     -0.990      0.322     -10.983       3.609
+C(Job_Role)[T.Customer Support Agent]                                                   -0.9039      4.060     -0.223      0.824      -8.861       7.053
+C(Job_Role)[T.Data Analyst]                                                             -1.2703      3.053     -0.416      0.677      -7.254       4.714
+C(Job_Role)[T.Financial Analyst]                                                        -0.9662      3.494     -0.277      0.782      -7.815       5.883
+C(Job_Role)[T.HR Specialist]                                                            -4.7001      2.831     -1.660      0.097     -10.249       0.849
+C(Job_Role)[T.Healthcare Administrator]                                                 -5.9973      4.555     -1.317      0.188     -14.924       2.929
+C(Job_Role)[T.Legal & Compliance Officer]                                               -1.6014      3.865     -0.414      0.679      -9.177       5.974
+C(Job_Role)[T.Marketing Specialist]                                                     -3.3220      3.216     -1.033      0.302      -9.625       2.981
+C(Job_Role)[T.Operations Manager]                                                       -4.8276      3.299     -1.463      0.143     -11.293       1.638
+C(Job_Role)[T.Product Manager]                                                           2.4689      3.521      0.701      0.483      -4.432       9.370
+C(Job_Role)[T.Project Manager]                                                          -1.3509      3.228     -0.418      0.676      -7.678       4.977
+C(Job_Role)[T.Sales Representative]                                                     -2.0022      4.008     -0.500      0.617      -9.858       5.854
+C(Job_Role)[T.Software Engineer]                                                        -0.8736      3.316     -0.263      0.792      -7.372       5.625
+C(Job_Role)[T.Teacher / Trainer]                                                        -1.0904      4.461     -0.244      0.807      -9.834       7.654
+C(Region)[T.Europe]                                                                      0.1524      1.869      0.082      0.935      -3.511       3.815
+C(Region)[T.Latin America]                                                              -0.9272      2.179     -0.426      0.670      -5.198       3.344
+C(Region)[T.Middle East & Africa]                                                        1.2351      2.067      0.598      0.550      -2.815       5.286
+C(Region)[T.North America]                                                              -0.9402      1.621     -0.580      0.562      -4.117       2.237
+C(Region)[T.South Asia]                                                                 -1.5872      1.910     -0.831      0.406      -5.331       2.157
+AI_Agent_Usage_ord_c                                                                     0.8118      1.080      0.752      0.452      -1.305       2.929
+AI_Skill_Level_ord_c                                                                     2.3602      1.101      2.144      0.032       0.203       4.518
+AI_Agent_Usage_ord_c:AI_Skill_Level_ord_c                                                1.5745      0.663      2.376      0.017       0.276       2.873
+Trust_in_AI_c                                                                            1.7378      0.543      3.201      0.001       0.674       2.802
+Human_AI_Collaboration_ord_c                                                             0.8121      1.158      0.701      0.483      -1.457       3.081
+log_train_c                                                                              0.2328      0.565      0.412      0.681      -0.875       1.341
+log_cost                                                                                 1.6284      1.393      1.169      0.243      -1.103       4.360
+Company_Size_ord                                                                         0.3052      0.646      0.473      0.637      -0.961       1.571
+Age_Group_ord                                                                           -0.0196      0.518     -0.038      0.970      -1.034       0.995
+Workload_Level_ord                                                                      -0.8757      0.651     -1.346      0.178      -2.151       0.400
+==============================================================================
+Omnibus:                       94.507   Durbin-Watson:                   1.821
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              793.675
+Skew:                           0.587   Prob(JB):                    4.52e-173
+Kurtosis:                       9.243   Cond. No.                         112.
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC3)

@@ -1,0 +1,29 @@
+type_a,type_b,p_raw,p_holm
+Content Generation Agent,Multi-Agent System,5.624084898943175e-06,0.0001574743771704089
+Research & Analysis Agent,Multi-Agent System,0.00014735309506613131,0.003978533566785546
+Customer Service Agent,Multi-Agent System,0.0003215138332458133,0.008359359664391146
+Scheduling & Admin Agent,Multi-Agent System,0.0008251103369705583,0.020627758424263957
+Workflow Automation Agent,Multi-Agent System,0.0015926923039293061,0.03822461529430335
+Data Processing Agent,Content Generation Agent,0.0017011930755723218,0.0391274407381634
+Data Processing Agent,Customer Service Agent,0.006600976430320992,0.14522148146706182
+Coding Agent,Content Generation Agent,0.009112707935320583,0.19136686664173225
+Data Processing Agent,Research & Analysis Agent,0.011070539374713499,0.22141078749426998
+Data Processing Agent,Scheduling & Admin Agent,0.019356030770253156,0.36776458463481
+Coding Agent,Multi-Agent System,0.024111379676857475,0.43400483418343455
+Coding Agent,Customer Service Agent,0.04271404032007392,0.7261386854412566
+Workflow Automation Agent,Data Processing Agent,0.05388296541749646,0.8621274466799433
+Coding Agent,Research & Analysis Agent,0.0687869454488537,1.0
+Coding Agent,Scheduling & Admin Agent,0.11737766701199849,1.0
+Workflow Automation Agent,Coding Agent,0.2590482519385128,1.0
+Coding Agent,Data Processing Agent,0.26770103963431036,1.0
+Data Processing Agent,Multi-Agent System,0.2888005873057725,1.0
+Workflow Automation Agent,Content Generation Agent,0.29973312683545317,1.0
+Content Generation Agent,Research & Analysis Agent,0.43307008242757483,1.0
+Content Generation Agent,Scheduling & Admin Agent,0.501454520413404,1.0
+Workflow Automation Agent,Customer Service Agent,0.528541246683302,1.0
+Workflow Automation Agent,Research & Analysis Agent,0.6536171056950113,1.0
+Workflow Automation Agent,Scheduling & Admin Agent,0.7267737786646291,1.0
+Scheduling & Admin Agent,Customer Service Agent,0.7428379383461876,1.0
+Content Generation Agent,Customer Service Agent,0.8009393805191284,1.0
+Customer Service Agent,Research & Analysis Agent,0.8193867342704617,1.0
+Scheduling & Admin Agent,Research & Analysis Agent,0.9975774336218718,1.0

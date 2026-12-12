@@ -1,0 +1,7 @@
+variable,n_high,median_high,n_low,median_low,U,p,rank_biserial_r
+Productivity_Change_Percent,239,14.6,103,1.3,19718.0,0.0,0.602
+Hours_Saved_Per_Week,233,8.4,103,1.2,23111.0,0.0,0.926
+Job_Satisfaction,233,7.0,103,6.0,17864.5,0.0,0.4888
+Trust_in_AI,232,6.0,101,4.0,18989.5,0.0,0.6208
+Error_Rate,235,7.6,89,9.5,8402.5,0.0063,-0.1965
+Training_Hours,226,18.0,100,7.5,16103.5,0.0,0.4251

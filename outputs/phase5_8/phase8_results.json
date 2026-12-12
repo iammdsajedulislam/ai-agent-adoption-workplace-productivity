@@ -1,0 +1,97 @@
+{
+ "silhouette": {
+  "2": 0.3362149713133272,
+  "3": 0.2440208886076277,
+  "4": 0.2581487628758276,
+  "5": 0.21413502131315268,
+  "6": 0.21290930699080374,
+  "7": 0.21479743478308727
+ },
+ "k_chosen": 2,
+ "ARI_kmeans_vs_ward": 0.5350309974746719,
+ "profiles": {
+  "Emerging adopters": {
+   "n": 287,
+   "usage": 1.829,
+   "skill": 0.585,
+   "collab": 0.697,
+   "trust": 4.67,
+   "training": 8.0,
+   "productivity_mean": 3.375,
+   "productivity_median": 2.7,
+   "share_decline": 0.376,
+   "hours_saved": 2.5,
+   "job_sat": 5.85,
+   "share_positive_impact": 0.397
+  },
+  "Advanced adopters": {
+   "n": 229,
+   "usage": 3.105,
+   "skill": 1.965,
+   "collab": 2.1,
+   "trust": 6.688,
+   "training": 22.0,
+   "productivity_mean": 18.366,
+   "productivity_median": 18.5,
+   "share_decline": 0.057,
+   "hours_saved": 9.0,
+   "job_sat": 7.556,
+   "share_positive_impact": 0.856
+  }
+ },
+ "kruskal_segments": {
+  "H": 148.31014993230642,
+  "p": 4.058207690087586e-34,
+  "eps2": 0.2865956224363938
+ },
+ "segment_by_agent_type": {
+  "Emerging adopters": {
+   "Coding Agent": 0.115,
+   "Content Generation Agent": 0.171,
+   "Customer Service Agent": 0.087,
+   "Data Processing Agent": 0.094,
+   "Multi-Agent System": 0.139,
+   "No Agent": 0.045,
+   "Research & Analysis Agent": 0.139,
+   "Scheduling & Admin Agent": 0.084,
+   "Workflow Automation Agent": 0.125
+  },
+  "Advanced adopters": {
+   "Coding Agent": 0.122,
+   "Content Generation Agent": 0.148,
+   "Customer Service Agent": 0.079,
+   "Data Processing Agent": 0.1,
+   "Multi-Agent System": 0.24,
+   "No Agent": 0.0,
+   "Research & Analysis Agent": 0.14,
+   "Scheduling & Admin Agent": 0.07,
+   "Workflow Automation Agent": 0.1
+  }
+ },
+ "pca_var": [
+  0.6165348552164833,
+  0.1576799773978147
+ ],
+ "scenarios": {
+  "Beginners: +1 usage level": {
+   "n": 119,
+   "mean_change_pp": -1.0696899887222036
+  },
+  "Beginners: +1 skill level": {
+   "n": 119,
+   "mean_change_pp": 1.049760872325992
+  },
+  "Beginners: +1 usage and +1 skill": {
+   "n": 119,
+   "mean_change_pp": 1.5412964675774479
+  },
+  "Advanced/Expert: +1 usage level": {
+   "n": 164,
+   "mean_change_pp": 1.6351066069158924
+  },
+  "Low adopters (No/Low usage): +1 skill level": {
+   "n": 94,
+   "mean_change_pp": -0.037692144423060917
+  }
+ }
+}

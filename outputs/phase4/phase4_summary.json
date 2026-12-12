@@ -1,0 +1,86 @@
+{
+ "N_analysis": 516,
+ "region_kruskal": {
+  "H": 2.937729394299988,
+  "p": 0.7095856935054912
+ },
+ "region_n": {
+  "North America": 137,
+  "Europe": 117,
+  "South Asia": 84,
+  "East & SE Asia/Oceania": 84,
+  "Middle East & Africa": 49,
+  "Latin America": 45
+ },
+ "mean_ci_by_AI_Agent_Usage": {
+  "No Usage": [
+   0.18,
+   -2.38,
+   2.75,
+   13
+  ],
+  "Low": [
+   1.91,
+   -0.14,
+   3.97,
+   90
+  ],
+  "Moderate": [
+   6.0,
+   4.34,
+   7.67,
+   174
+  ],
+  "High": [
+   13.23,
+   10.8,
+   15.66,
+   158
+  ],
+  "Very High": [
+   23.03,
+   20.07,
+   25.98,
+   81
+  ]
+ },
+ "mean_ci_by_AI_Skill_Level": {
+  "Beginner": [
+   0.68,
+   -1.02,
+   2.39,
+   129
+  ],
+  "Intermediate": [
+   7.84,
+   6.11,
+   9.58,
+   205
+  ],
+  "Advanced": [
+   16.86,
+   14.41,
+   19.31,
+   126
+  ],
+  "Expert": [
+   25.19,
+   21.76,
+   28.61,
+   53
+  ]
+ },
+ "share_negative": 0.23449612403100775,
+ "share_negative_by_usage": {
+  "No Usage": 0.385,
+  "Low": 0.467,
+  "Moderate": 0.276,
+  "High": 0.158,
+  "Very High": 0.012
+ },
+ "jonckheere_proxy_spearman_usage": {
+  "statistic": 0.48304464013270765,
+  "pvalue": 1.598101851951406e-31,
+  "correlation": 0.48304464013270765
+ }
+}

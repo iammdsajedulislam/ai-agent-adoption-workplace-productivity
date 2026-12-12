@@ -1,0 +1,5 @@
+skill,n,slope_per_usage_level,ci_low,ci_high,p
+Beginner,129,0.8753,-1.1749,2.9255,0.4043
+Intermediate,205,4.3123,2.4729,6.1517,0.0
+Advanced,126,4.4587,1.5562,7.3613,0.0032
+Expert,53,4.6392,-0.3911,9.6696,0.0766

@@ -1,0 +1,78 @@
+{
+ "n_raw": [
+  523,
+  22
+ ],
+ "fixes": {
+  "Country": 9,
+  "Industry": 10,
+  "Company_Size": 14,
+  "Job_Role": 7,
+  "Age_Group": 13,
+  "AI_Skill_Level": 8,
+  "Human_AI_Collaboration": 1,
+  "Trust_in_AI_set_NaN": {
+   "n": 1,
+   "values": [
+    11.0
+   ]
+  },
+  "Job_Satisfaction_set_NaN": {
+   "n": 1,
+   "values": [
+    0.0
+   ]
+  },
+  "Training_Hours_set_NaN": {
+   "n": 4,
+   "values": [
+    -8.0,
+    243.0,
+    254.0,
+    335.0
+   ]
+  },
+  "Tasks_Automated_set_NaN": {
+   "n": 2,
+   "values": [
+    234.0,
+    391.0
+   ]
+  },
+  "Monthly_AI_Cost_set_NaN": {
+   "n": 3,
+   "values": [
+    2710.65,
+    3219.23,
+    6075.96
+   ]
+  },
+  "Error_Rate_set_NaN": {
+   "n": 3,
+   "values": [
+    56.0,
+    63.2,
+    67.2
+   ]
+  },
+  "Productivity_Change_Percent_set_NaN": {
+   "n": 1,
+   "values": [
+    128.3
+   ]
+  }
+ },
+ "missing_after_cleaning": {
+  "Age_Group": 8,
+  "Tasks_Automated": 7,
+  "Hours_Saved_Per_Week": 8,
+  "Productivity_Change_Percent": 7,
+  "AI_Skill_Level": 3,
+  "Training_Hours": 19,
+  "Monthly_AI_Cost": 9,
+  "Job_Satisfaction": 13,
+  "Trust_in_AI": 10,
+  "Error_Rate": 21
+ },
+ "complete_cases": 426
+}
