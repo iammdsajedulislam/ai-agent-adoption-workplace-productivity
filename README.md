@@ -1,9 +1,8 @@
 # AI Agent Adoption Intensity, AI Skills and Workplace Productivity (2024–2026)
 ### An explainable machine learning analysis of employees
 
-This repository holds the data audit, exploratory data analysis (EDA), statistical tests, machine learning (ML) models, explainable AI (XAI) analysis and manuscript for an empirical study prepared for the *Journal of Information Systems and Technology Management* (JISTEM).
+This repository holds the data audit, exploratory data analysis (EDA), statistical tests, machine learning (ML) models, explainable AI (XAI) analysis and manuscript for an empirical study.
 
-> **Status:** manuscript in preparation. Keep this repository **private** until the paper's blind review is finished, because a public repository could reveal the authors to reviewers.
 
 ## Quick links
 | What | Where |
